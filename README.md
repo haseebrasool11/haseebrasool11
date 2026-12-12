@@ -23,6 +23,13 @@ BS Robotics and Artificial Intelligence student at the University of Lahore. I b
 
 ## Projects
 
+### HR Trader — HRT Trading Agency Website
+A professional forex and trading solutions website with a market ticker, position size calculator, trading workflow, courses, and signals sections.
+- Live: https://hrttradingagency.netlify.app/
+- Code: https://github.com/haseebrasool11/hrt-trading-agency
+
+**Tech:** Web development, Netlify
+
 ### AI Career Guidance System (Python) — In Progress
 A Python-based AI project that helps students choose the right career path using their skills, interests, and survey-based data on youth unemployment and the skill gap. Built as part of research on how AI-based career guidance can reduce youth unemployment.
 
