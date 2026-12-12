@@ -1,25 +1,37 @@
+![AI/Robotics Engineer](banner.jpg)
+
 # Hi, I'm Haseeb Rasool
 
-BS Robotics and Artificial Intelligence student at the University of Lahore, Pakistan. I am interested in artificial intelligence, robotics, and building practical software projects.
+**AI/Robotics Engineer | Full Stack Developer | Lahore, Pakistan**
+
+BS Robotics and Artificial Intelligence student at the University of Lahore. I build AI-powered solutions and full stack web applications, with a focus on practical products that solve real-world problems.
 
 ## About Me
 
-- Studying Robotics and Artificial Intelligence (3rd semester)
+- Studying Robotics and Artificial Intelligence (3rd semester) at the University of Lahore
+- AI developer and engineer, working with Python for intelligent systems
+- Full stack web developer, building complete web applications from frontend to backend
 - Completed a 6-month CCA (Certificate in Computer Applications) course
-- Currently learning machine learning and robotics fundamentals
-- Interested in AI-based solutions for real-world problems, including career guidance for youth
+- Interested in AI-based career guidance, robotics, and automation
 
-## Skills
+## Tech Stack
 
-- **Programming:** Python, C++, HTML, CSS, JavaScript
-- **Tools:** Git, GitHub
-- **Areas of interest:** Artificial Intelligence, Machine Learning, Robotics
+- **AI & Programming:** Python, C++
+- **Frontend:** HTML, CSS, JavaScript
+- **Full Stack Development:** MERN Stack, Next.js, React, Node.js
+- **Databases & Tools:** MongoDB, Git, GitHub
 
 ## Projects
 
-- [Personal Portfolio Website](https://github.com/haseebrasool11/haseebrasool) — a static portfolio website built with HTML, CSS, and JavaScript, deployed with GitHub Pages: https://haseebrasool11.github.io/haseebrasool/
+### AI Career Guidance System (Python) — In Progress
+A Python-based AI project that helps students choose the right career path using their skills, interests, and survey-based data on youth unemployment and the skill gap. Built as part of research on how AI-based career guidance can reduce youth unemployment.
 
-More projects in Python, AI, and robotics are in progress.
+**Tech:** Python, AI/ML concepts, data analysis
+
+### Personal Portfolio Website
+A personal portfolio website built with HTML, CSS, and JavaScript, deployed with GitHub Pages.
+- Live: https://haseebrasool11.github.io/haseebrasool/
+- Code: https://github.com/haseebrasool11/haseebrasool
 
 ## Connect With Me
 
