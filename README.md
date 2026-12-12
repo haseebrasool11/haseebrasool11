@@ -28,6 +28,11 @@ AI model predicting student marks from study hours and attendance. Random Forest
 - Code: https://github.com/haseebrasool11/marks-prediction-api
 **Tech:** Python, Random Forest, FastAPI, MLflow, Docker
 
+### AI Object Detection System
+Detects and classifies objects from camera or image with YOLO and OpenCV, draws bounding boxes with confidence scores and counts objects by class.
+- Code: https://github.com/haseebrasool11/ai-object-detection-system
+**Tech:** Python, OpenCV, YOLO, PyTorch
+
 ### HR Trader — HRT Trading Agency Website
 A professional forex and trading solutions website with a market ticker, position size calculator, trading workflow, courses, and signals sections.
 - Live: https://hrttradingagency.netlify.app/
