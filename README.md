@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Haseeb Rasool
 
-<!--
-**haseebrasool11/haseebrasool11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Robotics and Artificial Intelligence student at the University of Lahore, Pakistan. I am interested in artificial intelligence, robotics, and building practical software projects.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Studying Robotics and Artificial Intelligence (3rd semester)
+- Completed a 6-month CCA (Certificate in Computer Applications) course
+- Currently learning machine learning and robotics fundamentals
+- Interested in AI-based solutions for real-world problems, including career guidance for youth
+
+## Skills
+
+- **Programming:** Python, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub
+- **Areas of interest:** Artificial Intelligence, Machine Learning, Robotics
+
+## Projects
+
+- [Personal Portfolio Website](https://github.com/haseebrasool11/haseebrasool) — a static portfolio website built with HTML, CSS, and JavaScript, deployed with GitHub Pages: https://haseebrasool11.github.io/haseebrasool/
+
+More projects in Python, AI, and robotics are in progress.
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/haseeb-rasool-2178553a2
+- Location: Lahore, Pakistan
