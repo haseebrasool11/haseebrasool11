@@ -23,6 +23,11 @@ BS Robotics and Artificial Intelligence student at the University of Lahore. I b
 
 ## Projects
 
+### Marks Prediction API
+AI model predicting student marks from study hours and attendance. Random Forest (MAE 2.97) served with FastAPI, experiments tracked with MLflow, containerised with Docker.
+- Code: https://github.com/haseebrasool11/marks-prediction-api
+**Tech:** Python, Random Forest, FastAPI, MLflow, Docker
+
 ### HR Trader — HRT Trading Agency Website
 A professional forex and trading solutions website with a market ticker, position size calculator, trading workflow, courses, and signals sections.
 - Live: https://hrttradingagency.netlify.app/
