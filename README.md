@@ -11,7 +11,7 @@ BS Robotics and Artificial Intelligence student at the University of Lahore, Pak
 
 ## Skills
 
-- **Programming:** Python, HTML, CSS, JavaScript
+- **Programming:** Python, C++, HTML, CSS, JavaScript
 - **Tools:** Git, GitHub
 - **Areas of interest:** Artificial Intelligence, Machine Learning, Robotics
 
