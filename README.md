@@ -30,6 +30,13 @@ A professional forex and trading solutions website with a market ticker, positio
 
 **Tech:** Web development, Netlify
 
+### Gadget Home — E-Commerce Website
+An online gadget store for wireless earbuds and gadgets with product catalogue, colour selection, and one-tap WhatsApp ordering.
+- Live: https://homegadget.netlify.app/
+- Code: https://github.com/haseebrasool11/home-gadget
+
+**Tech:** Web development, e-commerce, Netlify
+
 ### AI Career Guidance System (Python) — In Progress
 A Python-based AI project that helps students choose the right career path using their skills, interests, and survey-based data on youth unemployment and the skill gap. Built as part of research on how AI-based career guidance can reduce youth unemployment.
 
