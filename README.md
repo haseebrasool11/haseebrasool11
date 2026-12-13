@@ -29,6 +29,8 @@ Detects and classifies objects from camera or image with YOLO and OpenCV, draws 
 - Code: https://github.com/haseebrasool11/ai-object-detection-system
 **Tech:** Python, OpenCV, YOLO, PyTorch
 
+**CareerPath AI — Intelligent Career Guidance Platform** — Python/FastAPI + Pandas, NumPy, Scikit-learn recommendation engine with React/TypeScript frontend; explainable top-5 career recommendations, skill gap analysis and learning roadmaps. [Repository](https://github.com/haseebrasool11/careerpath-ai)
+
 ### Marks Prediction API
 AI model predicting student marks from study hours and attendance. Random Forest (MAE 2.97) served with FastAPI, experiments tracked with MLflow, containerised with Docker.
 - Code: https://github.com/haseebrasool11/marks-prediction-api
