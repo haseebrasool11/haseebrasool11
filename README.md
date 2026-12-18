@@ -38,6 +38,12 @@ Computer vision tracker that follows a ball hidden under one of three identical 
 - Code: https://github.com/haseebrasool11/cup-shuffle-tracker
 - Tech: Python, NumPy, Pillow, OpenCV
 
+### Pine Script Indicators
+
+Pine Script v6 indicators for gold trading: SMC Pro Plus (BOS/CHoCH, order blocks, FVG, entry/SL/TP), Gold System (fractal zones, session VWAP, kill zones), EMA+RSI alerts with JSON webhook alerts. Sample previews only.
+- Code: https://github.com/haseebrasool11/pine-script-indicators
+- Tech: Pine Script v6, TradingView
+
 ### Marks Prediction API
 AI model predicting student marks from study hours and attendance. Random Forest (MAE 2.97) served with FastAPI, experiments tracked with MLflow, containerised with Docker.
 - Code: https://github.com/haseebrasool11/marks-prediction-api
