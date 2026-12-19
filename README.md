@@ -73,6 +73,12 @@ A personal portfolio website built with HTML, CSS, and JavaScript, deployed with
 - Live: https://haseebrasool11.github.io/haseebrasool/
 - Code: https://github.com/haseebrasool11/haseebrasool
 
+### Pattern Guess Live
+Live finger tracking that guesses Android pattern from thumb movement - OpenCV + MediaPipe.
+- Code: https://github.com/haseebrasool11/pattern-guess-live
+
+**Tech:** Python, OpenCV, MediaPipe
+
 ## Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/haseeb-rasool-2178553a2
