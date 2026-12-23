@@ -31,6 +31,10 @@ Detects and classifies objects from camera or image with YOLO and OpenCV, draws 
 
 **CareerPath AI — Intelligent Career Guidance Platform** — Python/FastAPI + Pandas, NumPy, Scikit-learn recommendation engine with React/TypeScript frontend; explainable top-5 career recommendations, skill gap analysis and learning roadmaps. [Repository](https://github.com/haseebrasool11/careerpath-ai)
 
+### Gaze Tracker
+AI gaze tracker - iris + head direction se batata hai banda kahan dekh raha hai (Python, OpenCV, MediaPipe).
+- Code: https://github.com/haseebrasool11/gaze-tracker
+
 ### Cup Shuffle Tracker
 
 Computer vision tracker that follows a ball hidden under one of three identical cups during a fast shuffle, using only motion tracking with velocity prediction. Tested 50/50 correct at 1.0x to 2.4x speed, about 0.46 second per shuffle. Also has a webcam version with OpenCV.
