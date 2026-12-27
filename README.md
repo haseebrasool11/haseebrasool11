@@ -31,6 +31,14 @@ Detects and classifies objects from camera or image with YOLO and OpenCV, draws 
 
 **CareerPath AI — Intelligent Career Guidance Platform** — Python/FastAPI + Pandas, NumPy, Scikit-learn recommendation engine with React/TypeScript frontend; explainable top-5 career recommendations, skill gap analysis and learning roadmaps. [Repository](https://github.com/haseebrasool11/careerpath-ai)
 
+### Plan-to-Code Robot
+
+Robot ko plain English mein instruction do, system plan banata hai, Python robot code likhta hai, safety check ke baad robot arm kaam karta hai. Unsafe code reject ho jata hai.
+
+- Code: https://github.com/haseebrasool11/plan-to-code-robot
+
+**Tech:** Python
+
 ### Gaze Tracker
 AI gaze tracker - iris + head direction se batata hai banda kahan dekh raha hai (Python, OpenCV, MediaPipe).
 - Code: https://github.com/haseebrasool11/gaze-tracker
