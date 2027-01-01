@@ -39,6 +39,12 @@ Robot ko plain English mein instruction do, system plan banata hai, Python robot
 
 **Tech:** Python
 
+### Gesture Robot
+Control a robot arm with hand gestures — MediaPipe hand tracking, gesture recognition, safety limits, Python simulation.
+- Code: https://github.com/haseebrasool11/gesture-robot
+
+**Tech:** Python, MediaPipe, OpenCV
+
 ### Gaze Tracker
 AI gaze tracker - iris + head direction se batata hai banda kahan dekh raha hai (Python, OpenCV, MediaPipe).
 - Code: https://github.com/haseebrasool11/gaze-tracker
